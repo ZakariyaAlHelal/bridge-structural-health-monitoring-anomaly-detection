@@ -10,9 +10,11 @@ The deployed dashboard is available here:
 
 ## Contents
 
-- `Bridge_Monitoring_Dashboard.py` — interactive Streamlit dashboard
-- `dashboard_input.csv` — validated event-level scores, warning decisions, and fixed thresholds
-- `requirements.txt` — Python dependencies
+- [`A4_G1_Final_Course_Project.ipynb`](A4_G1_Final_Course_Project.ipynb) — complete analytical notebook
+- [`Bridge_SHM_Anomaly_Detection_Paper.pdf`](Bridge_SHM_Anomaly_Detection_Paper.pdf) — scientific manuscript
+- [`Bridge_Monitoring_Dashboard.py`](Bridge_Monitoring_Dashboard.py) — interactive Streamlit dashboard
+- [`dashboard_input.csv`](dashboard_input.csv) — validated event-level scores, warning decisions, and fixed thresholds
+- [`requirements.txt`](requirements.txt) — Python dependencies
 
 ## Analytical approach
 
