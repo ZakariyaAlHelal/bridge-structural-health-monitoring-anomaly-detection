@@ -8,7 +8,7 @@ The deployed dashboard is available here:
 
 ## Contents
 
-- - [`A4_G1_Final_Course_Project.ipynb`](A4_G1_Final_Course_Project.ipynb) — complete analytical notebook
+- [`A4_G1_Final_Course_Project.ipynb`](A4_G1_Final_Course_Project.ipynb) — complete analytical notebook
 - [`manuscript.pdf`](manuscript.pdf) — scientific manuscript
 - [Live Streamlit dashboard](https://bridge-shm-anomaly-detection.streamlit.app) — interactive monitoring dashboard
 - [`Bridge_Monitoring_Dashboard.py`](Bridge_Monitoring_Dashboard.py) — dashboard source code
