@@ -6,13 +6,16 @@ The deployed dashboard is available here:
 
 [Open the Bridge Structural Health Monitoring Dashboard](https://bridge-shm-anomaly-detection.streamlit.app)
 
-## Contents
+## Project deliverables
 
-- [`A4_G1_Final_Course_Project.ipynb`](A4_G1_Final_Course_Project.ipynb) — complete analytical notebook
-- [`Scientific_Manuscript.pdf`](Scientific_Manuscript.pdf) — scientific manuscript
-- [`Live Streamlit dashboard`](https://bridge-shm-anomaly-detection.streamlit.app) — interactive monitoring dashboard
+1. [Final analytical notebook](A4_G1_Final_Course_Project.ipynb) — complete analysis, modeling, evaluation, and interpretation
+2. [Scientific manuscript](Scientific_Manuscript.pdf) — formal written presentation of the project
+3. [Live Streamlit dashboard](https://bridge-shm-anomaly-detection.streamlit.app) — interactive monitoring and simulation interface
+
+## Supporting files
+
 - [`Bridge_Monitoring_Dashboard.py`](Bridge_Monitoring_Dashboard.py) — dashboard source code
-- [`dashboard_input.csv`](dashboard_input.csv) — validated event-level scores, warning decisions, and fixed thresholds
+- [`dashboard_input.csv`](dashboard_input.csv) — validated dashboard data and fixed thresholds
 - [`requirements.txt`](requirements.txt) — Python dependencies
 
 ## Analytical approach
