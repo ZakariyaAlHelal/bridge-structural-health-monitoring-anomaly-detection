@@ -1,7 +1,6 @@
 # Data-Driven Unsupervised Anomaly Detection for Bridge Structural Health Monitoring
 
-This repository contains a course-project implementation for event-level anomaly detection using structural-health-monitoring data from the Vänersborg Bridge in Sweden. The analysis examines sensor responses from bridge events to identify unusual structural behaviour that may support inspection planning and engineering assessment.
-## Live dashboard
+This repository contains a course-project implementation for event-level anomaly detection using structural-health-monitoring data from the Vänersborg Bridge in Sweden. The analysis examines sensor responses from bridge events to identify unusual structural behaviour and support inspection planning and engineering assessment.
 
 The deployed dashboard is available here:
 
@@ -9,9 +8,10 @@ The deployed dashboard is available here:
 
 ## Contents
 
-- [`A4_G1_Final_Course_Project.ipynb`](A4_G1_Final_Course_Project.ipynb) — complete analytical notebook
-- [`Bridge_SHM_Anomaly_Detection_Paper.pdf`](Bridge_SHM_Anomaly_Detection_Paper.pdf) — scientific manuscript
-- [`Bridge_Monitoring_Dashboard.py`](Bridge_Monitoring_Dashboard.py) — interactive Streamlit dashboard
+- - [`A4_G1_Final_Course_Project.ipynb`](A4_G1_Final_Course_Project.ipynb) — complete analytical notebook
+- [`manuscript.pdf`](manuscript.pdf) — scientific manuscript
+- [Live Streamlit dashboard](https://bridge-shm-anomaly-detection.streamlit.app) — interactive monitoring dashboard
+- [`Bridge_Monitoring_Dashboard.py`](Bridge_Monitoring_Dashboard.py) — dashboard source code
 - [`dashboard_input.csv`](dashboard_input.csv) — validated event-level scores, warning decisions, and fixed thresholds
 - [`requirements.txt`](requirements.txt) — Python dependencies
 
