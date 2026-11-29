@@ -28,11 +28,3 @@ The project compares:
 - Historical warning agreement and sensitivity analysis
 
 The dashboard also includes an adjustable simulation scenario for exploring hypothetical anomaly conditions. The simulation is separate from the validated historical results.
-
-## Running the dashboard locally
-
-Install the required packages and launch the dashboard:
-
-```bash
-pip install -r requirements.txt
-streamlit run Bridge_Monitoring_Dashboard.py
