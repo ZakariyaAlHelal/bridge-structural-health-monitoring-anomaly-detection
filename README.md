@@ -1,4 +1,4 @@
-# Data-Driven Unsupervised Anomaly Detection for Bridge Structural Health Monitoring
+# Data-Driven Unsupervised Anomaly Detection for Structural Health Monitoring: A Vänersborg Bridge Case Study
 
 This repository contains a course-project implementation for event-level anomaly detection using structural-health-monitoring data from the Vänersborg Bridge in Sweden. The analysis examines sensor responses from bridge events to identify unusual structural behaviour and support inspection planning and engineering assessment.
 
