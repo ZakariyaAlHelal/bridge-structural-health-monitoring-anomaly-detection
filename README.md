@@ -18,12 +18,6 @@ The manuscript formally describes the problem, methodology, results, evaluation,
 
 [Open the Live Streamlit Dashboard](https://bridge-shm-anomaly-detection.streamlit.app/)
 
-## Project deliverables
-
-1. [Notebook](Vanersborg_Bridge_SHM_Anomaly_Detection.ipynb) — complete analysis, modeling, evaluation, and interpretation
-2. [Scientific manuscript](Scientific_Manuscript.pdf) — formal scientific paper describing the project
-3. [Live Streamlit dashboard](https://bridge-shm-anomaly-detection.streamlit.app) — interactive monitoring and simulation interface
-
 ## Supporting files
 
 - [`Bridge_Monitoring_Dashboard.py`](Bridge_Monitoring_Dashboard.py) — dashboard source code
