@@ -8,7 +8,7 @@ The deployed dashboard is available here:
 
 ## Project deliverables
 
-1. [Notebook](A4_G1_Final_Course_Project.ipynb) — complete analysis, modeling, evaluation, and interpretation
+1. [Notebook](A4_G1_Course_Project.ipynb) — complete analysis, modeling, evaluation, and interpretation
 2. [Scientific manuscript](Scientific_Manuscript.pdf) — formal scientific paper describing the project
 3. [Live Streamlit dashboard](https://bridge-shm-anomaly-detection.streamlit.app) — interactive monitoring and simulation interface
 
