@@ -1,16 +1,14 @@
-# Data-Driven Unsupervised Anomaly Detection for Structural Health Monitoring
+# Data-Driven Unsupervised Anomaly Detection for Structural Health Monitoring: A Vänersborg Bridge Case Study
 
-## Vänersborg Bridge Case Study
+This repository contains a course-project implementation for event-level anomaly detection using structural-health-monitoring data from the Vänersborg Bridge in Sweden. The analysis examines sensor responses from bridge events to identify unusual structural behaviour and support inspection planning and engineering assessment.
+
+## Run the Notebook
 
 [![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ZakariyaAlHelal/bridge-structural-health-monitoring-anomaly-detection/blob/main/Vanersborg_Bridge_SHM_Anomaly_Detection.ipynb)
 
-This notebook presents the complete analysis, including feature engineering, PCA–Mahalanobis anomaly detection, comparative methods, sensitivity analysis, evaluation, and engineering interpretation.
+To reproduce the analysis, click **Open in Colab**, then select **Runtime → Run all**.
 
-**To reproduce the analysis:** Click **Open in Colab**, then select **Runtime → Run all**.
-
-**Repository:** [Bridge Structural Health Monitoring and Anomaly Detection](https://github.com/ZakariyaAlHelal/bridge-structural-health-monitoring-anomaly-detection)
-
-### Live Streamlit Dashboard
+## Live Streamlit Dashboard
 
 [Open the Live Streamlit Dashboard](https://bridge-shm-anomaly-detection.streamlit.app/)
 
