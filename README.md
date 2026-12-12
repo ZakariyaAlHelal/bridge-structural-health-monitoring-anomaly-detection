@@ -8,6 +8,12 @@ This repository contains a course-project implementation for event-level anomaly
 
 To reproduce the analysis, click **Open in Colab**, then select **Runtime → Run all**.
 
+## Scientific Manuscript
+
+[Read the Scientific Manuscript](Scientific_Manuscript.pdf)
+
+The manuscript formally describes the problem, methodology, results, evaluation, and engineering interpretation.
+
 ## Live Streamlit Dashboard
 
 [Open the Live Streamlit Dashboard](https://bridge-shm-anomaly-detection.streamlit.app/)
