@@ -6,13 +6,13 @@
 
 This notebook presents the complete analysis, including feature engineering, PCA–Mahalanobis anomaly detection, comparative methods, sensitivity analysis, evaluation, and engineering interpretation.
 
-**To reproduce the analysis:** Select **Open in Google Colab**, then choose **Runtime → Run all**.
+**To reproduce the analysis:** Click **Open in Colab**, then select **Runtime → Run all**.
 
 **Repository:** [Bridge Structural Health Monitoring and Anomaly Detection](https://github.com/ZakariyaAlHelal/bridge-structural-health-monitoring-anomaly-detection)
 
-The deployed dashboard is available here:
+### Live Streamlit Dashboard
 
-[Open the Bridge Structural Health Monitoring Dashboard](https://bridge-shm-anomaly-detection.streamlit.app)
+[Open the Live Streamlit Dashboard](https://bridge-shm-anomaly-detection.streamlit.app/)
 
 ## Project deliverables
 
